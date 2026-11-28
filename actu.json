@@ -1,6 +1,18 @@
 {
  "lignes": [
   {
+   "titre": "Assurance-vie : les classes moyennes visées par le rabot du Sénat, ce que vous pouvez encore faire avant 2027",
+   "lien": "https://www.capital.fr/votre-argent/assurance-vie-les-classes-moyennes-visees-par-le-rabot-du-senat-ce-que-vous-pouvez-encore-faire-avant-2027-1532240",
+   "source": "Capital",
+   "date": "2026-11-28T17:49:38.000Z"
+  },
+  {
+   "titre": "Immobilier : Les hauts, les bas et les débats",
+   "lien": "https://www.franceinfo.fr/replay-radio/info-immobilier/immobilier-les-hauts-les-bas-et-les-debats_8281880.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
+   "source": "France Info",
+   "date": "2026-11-28T16:00:03.000Z"
+  },
+  {
    "titre": "Le numéro 2 de la Banque centrale européenne écarte un scénario à la grecque pour la dette française",
    "lien": "https://www.franceinfo.fr/economie/crise/le-numero-2-de-la-banque-centrale-europeenne-ecarte-un-scenario-a-la-grecque-pour-la-dette-francaise_8304585.html#xtor=RSS-3-%5Beconomie%5D",
    "source": "France Info",
@@ -23,12 +35,6 @@
    "lien": "https://www.lemonde.fr/idees/article/2026/11/28/etablir-une-regle-d-or-budgetaire-n-otera-pas-le-besoin-de-relever-l-age-de-la-retraite-ou-d-augmenter-le-temps-de-travail_6816099_3232.html",
    "source": "Le Monde",
    "date": "2026-11-28T11:00:15.000Z"
-  },
-  {
-   "titre": "Roland Lescure voit un \"avertissement\" dans la décision de S&P et maintient l'objectif d'un déficit public à 5% en 2027",
-   "lien": "https://www.franceinfo.fr/economie/crise/crise-de-la-dette/roland-lescure-voit-un-avertissement-dans-la-decision-de-s-p-et-maintient-l-objectif-d-un-deficit-public-a-5-en-2027_8304339.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "France Info",
-   "date": "2026-11-28T07:47:25.000Z"
   },
   {
    "titre": "Règle d’or budgétaire : « Ce qui discipline la dépense, ce ne sont pas les règles, mais la croissance économique »",
@@ -65,12 +71,6 @@
    "lien": "https://www.capital.fr/votre-argent/etf-actifs-quand-payer-plus-cher-qu-un-etf-indiciel-vaut-le-coup-1532105",
    "source": "Capital",
    "date": "2026-11-27T11:00:00.000Z"
-  },
-  {
-   "titre": "\"Millionnaires patriotes\" qui souhaitent payer plus d'impôts : \"Il faut vraiment les féliciter pour ça, mais il faut voir aussi que c'est très insuffisant par rapport à ce dont on aurait besoin\", pointe l'économiste Denis Durand",
-   "lien": "https://www.franceinfo.fr/economie/impots/millionnaires-patriotes-qui-souhaitent-payer-plus-d-impots-il-faut-vraiment-les-feliciter-pour-ca-mais-il-faut-voir-aussi-que-c-est-tres-insuffisant-par-rapport-a-ce-dont-on-aurait-besoin-pointe-l-economiste-denis-durand_8302860.html#xtor=RSS-3-%5Beconomie%2Fimpots%5D",
-   "source": "France Info",
-   "date": "2026-11-27T10:52:14.000Z"
   }
  ],
  "sources": [
@@ -79,12 +79,12 @@
   "Capital",
   "MoneyVox"
  ],
- "fait": "2026-11-28T15:24:23.206Z",
+ "fait": "2026-11-28T22:28:05.109Z",
  "flux": [
   {
    "nom": "France Info/Impots",
    "etat": 200,
-   "ms": 814,
+   "ms": 1166,
    "vus": 3,
    "titres": 3,
    "dit": null
@@ -92,7 +92,7 @@
   {
    "nom": "France Info/Immobilier",
    "etat": 200,
-   "ms": 938,
+   "ms": 431,
    "vus": 4,
    "titres": 3,
    "dit": null
@@ -100,7 +100,7 @@
   {
    "nom": "France Info/Retraite",
    "etat": 200,
-   "ms": 912,
+   "ms": 1463,
    "vus": 5,
    "titres": 3,
    "dit": null
@@ -108,7 +108,7 @@
   {
    "nom": "Le Monde/Argent",
    "etat": 200,
-   "ms": 324,
+   "ms": 219,
    "vus": 3,
    "titres": 3,
    "dit": null
@@ -116,7 +116,7 @@
   {
    "nom": "Capital/Votre argent",
    "etat": 200,
-   "ms": 387,
+   "ms": 689,
    "vus": 5,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://feed.prismamediadigital.com/v1/cap/rss?limit=20&categories=votre-argent"
@@ -124,23 +124,23 @@
   {
    "nom": "MoneyVox",
    "etat": 200,
-   "ms": 162,
-   "vus": 4,
+   "ms": 101,
+   "vus": 5,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://www.moneyvox.fr/actu/rss.php"
   },
   {
    "nom": "France Info/Economie",
    "etat": 200,
-   "ms": 394,
-   "vus": 9,
+   "ms": 374,
+   "vus": 8,
    "titres": 3,
    "dit": null
   },
   {
    "nom": "Le Monde/Economie",
    "etat": 200,
-   "ms": 332,
+   "ms": 227,
    "vus": 9,
    "titres": 3,
    "dit": null
