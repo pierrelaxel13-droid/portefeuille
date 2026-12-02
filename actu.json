@@ -1,28 +1,58 @@
 {
  "lignes": [
   {
-   "titre": "Calendrier 2027 : « Est-ce que je peux donner aux pompiers par carte bancaire ? »",
-   "lien": "https://www.moneyvox.fr/votre-argent/actualites/111388/calendrier-2027-est-ce-que-je-peux-donner-aux-pompiers-par-carte-bancaire",
-   "source": "MoneyVox",
-   "date": "2026-11-30T18:00:09.000Z"
-  },
-  {
-   "titre": "CAC 40, Hermès, inflation sous-jacente.. Le journal de la Bourse du lundi 30 novembre 2026",
-   "lien": "https://www.moneyvox.fr/bourse/actualites/111492/cac-40-hermes-inflation-sous-jacente-le-journal-de-la-bourse-du-lundi-30-novembre-2026",
-   "source": "MoneyVox",
-   "date": "2026-11-30T17:14:57.000Z"
-  },
-  {
-   "titre": "Budget 2027 : finalement... le Sénat revote et maintient la demi-part fiscale des parents seuls",
-   "lien": "https://www.moneyvox.fr/impot/actualites/111487/budget-2027-finalement-le-senat-revote-et-maintient-la-demi-part-fiscale-des-parents-seuls",
-   "source": "MoneyVox",
-   "date": "2026-11-30T16:59:47.000Z"
-  },
-  {
-   "titre": "Une note produite par l'entourage du ministre du Travail étrille la réforme des retraites proposée par Marine Le Pen",
-   "lien": "https://www.franceinfo.fr/politique/front-national/une-note-du-ministere-du-travail-etrille-la-reforme-des-retraites-proposee-par-marine-le-pen_8307024.html#xtor=RSS-3-%5Beconomie%2Fretraite%5D",
+   "titre": "Immobilier : c'est le moment de négocier les prix à la baisse",
+   "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/immobilier-c-est-le-moment-de-negocier-les-prix-a-la-baisse_8310099.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
    "source": "France Info",
-   "date": "2026-11-30T14:00:21.000Z"
+   "date": "2026-12-01T21:18:21.000Z"
+  },
+  {
+   "titre": "Les retraités suisses touchent pour la première fois un 13e mois",
+   "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/les-retraites-suisses-touchent-pour-la-premiere-fois-un-13e-mois_8310012.html#xtor=RSS-3-%5Beconomie%2Fretraite%5D",
+   "source": "France Info",
+   "date": "2026-12-01T20:23:40.000Z"
+  },
+  {
+   "titre": "\"Cette note est illégale\" : le député RN Jean-Philippe Tanguy annonce saisir la justice après l'étude de l'entourage du ministre du Travail qui critique la réforme des retraites de Marine Le Pen",
+   "lien": "https://www.franceinfo.fr/politique/front-national/cette-note-est-illegale-le-depute-rn-philippe-tanguy-annonce-saisir-la-justice-apres-l-etude-de-l-entourage-du-ministre-du-travail-qui-critique-la-reforme-des-retraites-de-marine-le-pen_8309823.html#xtor=RSS-3-%5Beconomie%2Fretraite%5D",
+   "source": "France Info",
+   "date": "2026-12-01T20:07:52.000Z"
+  },
+  {
+   "titre": "Succès de Wero, contrôle des Livrets A et budget de Noël : les 3 infos argent du jour",
+   "lien": "https://www.moneyvox.fr/votre-argent/actualites/111512/succes-de-wero-controle-des-livrets-a-et-budget-de-noel-les-3-infos-argent-du-jour",
+   "source": "MoneyVox",
+   "date": "2026-12-01T19:00:09.000Z"
+  },
+  {
+   "titre": "Bonne surprise pour l'inflation européenne, Renault, Forvia... Le Journal de la bourse du mardi 1er décembre 2026",
+   "lien": "https://www.moneyvox.fr/bourse/actualites/111513/bonne-surprise-pour-inflation-europeenne-renault-forvia-le-journal-de-la-bourse-du-mardi-1er-decembre-2026",
+   "source": "MoneyVox",
+   "date": "2026-12-01T17:26:24.000Z"
+  },
+  {
+   "titre": "Rénovation énergétique : le Crédit Mutuel Alliance Fédérale renforce son offre grâce au rachat d'un acteur spécialisé",
+   "lien": "https://www.moneyvox.fr/banque/actualites/111501/renovation-energetique-le-credit-mutuel-alliance-federale-renforce-son-offre-grace-au-rachat-un-acteur-specialise",
+   "source": "MoneyVox",
+   "date": "2026-12-01T17:12:12.000Z"
+  },
+  {
+   "titre": "Robert Reich : « Donald Trump a fait passer la Bourse et sa propre fortune avant la sécurité nationale »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/01/robert-reich-trump-a-fait-passer-la-bourse-et-sa-propre-fortune-avant-la-securite-nationale_6817257_3232.html",
+   "source": "Le Monde",
+   "date": "2026-12-01T17:00:04.000Z"
+  },
+  {
+   "titre": "Raphaël Languillon, géographe : « Dans la mise en place du zéro artificialisation nette, l’Etat a un rôle à jouer en termes d’aides et de fiscalité »",
+   "lien": "https://www.lemonde.fr/le-monde-evenements/article/2026/12/01/raphael-languillon-geographe-dans-la-mise-en-place-du-zero-artificialisation-nette-l-etat-a-un-role-a-jouer-en-termes-d-aides-et-de-fiscalite_6817203_4333359.html",
+   "source": "Le Monde",
+   "date": "2026-12-01T13:16:03.000Z"
+  },
+  {
+   "titre": "Sur le marché de l'immobilier, près de huit biens sur dix sont vendus en France à un prix plus bas que celui affiché au départ",
+   "lien": "https://www.franceinfo.fr/economie/sur-le-marche-de-l-immobilier-pres-de-huit-biens-sur-dix-sont-vendus-en-france-a-un-prix-plus-bas-que-celui-affiche-au-depart_8308011.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
+   "source": "France Info",
+   "date": "2026-12-01T05:33:41.000Z"
   },
   {
    "titre": "Monte Paschi Banque devient Banque Nouvant après son rachat par J.C. Flowers",
@@ -31,46 +61,16 @@
    "date": "2026-11-30T11:00:00.000Z"
   },
   {
-   "titre": "Compromis sur le budget 2027 : \"Il n'y a aucun tabou, si ce n'est l'atteinte d'un déficit à 5% et le principe de stabilité fiscale\", souligne le ministre Mathieu Lefèvre",
-   "lien": "https://www.franceinfo.fr/politique/compromis-sur-le-budget-2027-il-n-y-a-aucun-tabou-si-ce-n-est-l-atteinte-d-un-deficit-a-5-et-le-principe-de-stabilite-fiscale-souligne-le-ministre-mathieu-lefevre_8306595.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "France Info",
-   "date": "2026-11-30T08:27:41.000Z"
-  },
-  {
-   "titre": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
-   "lien": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-ministere-du-travail-denonce-la-reforme-des-retraites-du-rn-chiffres-et-scenario-a-l-appui_6816605_823448.html",
-   "source": "Le Monde",
-   "date": "2026-11-30T07:47:41.000Z"
-  },
-  {
-   "titre": "Les pays exportateurs de pétrole repoussent la réorganisation de leur production de brut",
-   "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/les-pays-exportateurs-de-petrole-repoussent-la-reorganisation-de-leur-production-de-brut_8284073.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "France Info",
-   "date": "2026-11-30T06:48:20.000Z"
-  },
-  {
    "titre": "Immobilier : comment vendre un bien démembré",
    "lien": "https://www.lemonde.fr/argent/article/2026/11/30/comment-vendre-un-bien-immobilier-demembre_6816597_1657007.html",
    "source": "Le Monde",
    "date": "2026-11-30T05:00:17.000Z"
   },
   {
-   "titre": "Les négociations commerciales sur les prix alimentaires s’ouvrent en pleines crises du pouvoir d’achat et du monde agricole",
-   "lien": "https://www.lemonde.fr/economie/article/2026/11/30/les-negociations-commerciales-sur-les-prix-alimentaires-s-ouvrent-en-pleines-crises-du-pouvoir-d-achat-et-du-monde-agricole_6816588_3234.html",
-   "source": "Le Monde",
-   "date": "2026-11-30T04:30:02.000Z"
-  },
-  {
    "titre": "Ce virement du fisc en janvier pourrait vous être réclamé, vous n'avez plus que jusqu'au 10 décembre pour l’éviter",
    "lien": "https://www.capital.fr/votre-argent/ce-virement-du-fisc-en-janvier-pourrait-vous-etre-reclame-vous-n-avez-plus-que-jusqu-au-10-decembre-pour-leviter-1532250",
    "source": "Capital",
    "date": "2026-11-29T14:14:44.000Z"
-  },
-  {
-   "titre": "Cumul emploi-retraite : qui va y perdre au 1er janvier 2027 ? La chronique de Jean-Jacques Manceau",
-   "lien": "https://www.capital.fr/votre-argent/cumul-emploi-retraite-qui-va-y-perdre-au-1er-janvier-2027-la-chronique-de-jean-jacques-manceau-1532141",
-   "source": "Capital",
-   "date": "2026-11-29T08:00:00.000Z"
   }
  ],
  "sources": [
@@ -79,12 +79,12 @@
   "Capital",
   "MoneyVox"
  ],
- "fait": "2026-11-30T18:58:42.737Z",
+ "fait": "2026-12-02T02:04:05.221Z",
  "flux": [
   {
    "nom": "France Info/Impots",
    "etat": 200,
-   "ms": 1546,
+   "ms": 918,
    "vus": 6,
    "titres": 3,
    "dit": null
@@ -92,57 +92,57 @@
   {
    "nom": "France Info/Immobilier",
    "etat": 200,
-   "ms": 2023,
-   "vus": 4,
+   "ms": 470,
+   "vus": 3,
    "titres": 3,
    "dit": null
   },
   {
    "nom": "France Info/Retraite",
    "etat": 200,
-   "ms": 940,
-   "vus": 5,
+   "ms": 1305,
+   "vus": 3,
    "titres": 3,
    "dit": null
   },
   {
    "nom": "Le Monde/Argent",
    "etat": 200,
-   "ms": 566,
-   "vus": 3,
+   "ms": 290,
+   "vus": 4,
    "titres": 3,
    "dit": null
   },
   {
    "nom": "Capital/Votre argent",
    "etat": 200,
-   "ms": 527,
-   "vus": 4,
+   "ms": 459,
+   "vus": 5,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://feed.prismamediadigital.com/v1/cap/rss?limit=20&categories=votre-argent"
   },
   {
    "nom": "MoneyVox",
    "etat": 200,
-   "ms": 145,
-   "vus": 3,
+   "ms": 183,
+   "vus": 6,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://www.moneyvox.fr/actu/rss.php"
   },
   {
    "nom": "France Info/Economie",
    "etat": 200,
-   "ms": 752,
-   "vus": 20,
+   "ms": 447,
+   "vus": 10,
    "titres": 3,
    "dit": null
   },
   {
    "nom": "Le Monde/Economie",
    "etat": 200,
-   "ms": 492,
-   "vus": 13,
-   "titres": 3,
+   "ms": 357,
+   "vus": 20,
+   "titres": 2,
    "dit": null
   }
  ]
