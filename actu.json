@@ -1,6 +1,30 @@
 {
  "lignes": [
   {
+   "titre": "Logement social : le gouvernement propose de retirer du projet de loi le droit de veto des maires",
+   "lien": "https://www.moneyvox.fr/immobilier/actualites/111584/logement-social-le-gouvernement-propose-de-retirer-du-projet-de-loi-le-droit-de-veto-des-maires",
+   "source": "MoneyVox",
+   "date": "2026-12-05T21:27:39.000Z"
+  },
+  {
+   "titre": "Crédit immobilier : les taux fixes pourraient disparaître selon le patron du Crédit Agricole",
+   "lien": "https://www.moneyvox.fr/credit/actualites/111583/credit-immobilier-les-taux-fixes-pourraient-disparaitre-selon-le-patron-du-credit-agricole",
+   "source": "MoneyVox",
+   "date": "2026-12-05T21:26:00.000Z"
+  },
+  {
+   "titre": "Téléthon : vous donnez 100 euros ce soir, le fisc vous en rendra 66 si vous êtes imposable",
+   "lien": "https://www.capital.fr/votre-argent/telethon-vous-donnez-100-euros-ce-soir-le-fisc-vous-en-rendra-66-si-vous-etes-imposable-1532444",
+   "source": "Capital",
+   "date": "2026-12-05T18:02:44.000Z"
+  },
+  {
+   "titre": "Crédit immobilier : avec la hausse des taux, comment emprunter avec méthode ?",
+   "lien": "https://www.franceinfo.fr/replay-radio/info-immobilier/credit-immobilier-avec-la-hausse-des-taux-comment-emprunter-avec-methode_8293148.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
+   "source": "France Info",
+   "date": "2026-12-05T16:00:02.000Z"
+  },
+  {
    "titre": "Assurance vie : le Sénat va-t-il raboter l’héritage des enfants ? La chronique de Jean-Jacques Manceau",
    "lien": "https://www.capital.fr/votre-argent/assurance-vie-le-senat-va-t-il-raboter-lheritage-des-enfants-la-chronique-de-jean-jacques-manceau-1532409",
    "source": "Capital",
@@ -19,18 +43,6 @@
    "date": "2026-12-05T05:30:09.000Z"
   },
   {
-   "titre": "Donation familiale : 300 000 euros sans impôts, l'exonération temporaire s'achève au 31 décembre 2026",
-   "lien": "https://www.moneyvox.fr/impot/actualites/111571/donation-familiale-300-000-euros-sans-impots-exoneration-temporaire-s-acheve-au-31-decembre-2026",
-   "source": "MoneyVox",
-   "date": "2026-12-05T04:00:09.000Z"
-  },
-  {
-   "titre": "Le bitcoin chute sous les 50.000 dollars, une première depuis 2024",
-   "lien": "https://www.moneyvox.fr/placement/actualites/111582/le-bitcoin-chute-sous-les-50000-dollars-une-premiere-depuis-2024",
-   "source": "MoneyVox",
-   "date": "2026-12-04T22:25:28.000Z"
-  },
-  {
    "titre": "Immobilier : jusqu'où les agences peuvent-elles utiliser l'IA pour mettre en valeur des biens ?",
    "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/immobilier-jusqu-ou-les-agences-peuvent-elles-utiliser-l-ia-pour-mettre-en-valeur-des-biens_8315436.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
    "source": "France Info",
@@ -41,12 +53,6 @@
    "lien": "https://www.lemonde.fr/economie/article/2026/12/04/la-planete-finance-bousculee-par-les-cyberattaques-dopees-a-l-ia-c-est-une-course-contre-la-montre-entre-les-banques-et-leurs-attaquants_6818252_3234.html",
    "source": "Le Monde",
    "date": "2026-12-04T14:13:21.000Z"
-  },
-  {
-   "titre": "L'OCDE relève sa prévision de croissance mondiale pour 2026, mais l'abaisse pour la France",
-   "lien": "https://www.franceinfo.fr/economie/croissance/l-ocde-releve-sa-prevision-de-croissance-mondiale-pour-2026-mais-l-abaisse-pour-la-france_8314209.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "France Info",
-   "date": "2026-12-04T11:54:51.000Z"
   },
   {
    "titre": "Des ultra-riches français échappent-ils à l'impôt sur le revenu ?",
@@ -65,12 +71,6 @@
    "lien": "https://www.capital.fr/votre-argent/parents-de-deux-enfants-votre-impot-sur-le-revenu-baisserait-avec-cette-promesse-de-marine-le-pen-1532406",
    "source": "Capital",
    "date": "2026-12-04T09:09:45.000Z"
-  },
-  {
-   "titre": "VRAI OU FAUX. Le coût des niches fiscales a-t-il doublé en 20 ans ?",
-   "lien": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-le-cout-des-niches-fiscales-a-t-il-double-en-20-ans_8291006.html#xtor=RSS-3-%5Beconomie%2Fimpots%5D",
-   "source": "France Info",
-   "date": "2026-12-04T09:08:24.000Z"
   }
  ],
  "sources": [
@@ -79,12 +79,12 @@
   "Capital",
   "MoneyVox"
  ],
- "fait": "2026-12-05T15:29:54.640Z",
+ "fait": "2026-12-05T22:40:24.877Z",
  "flux": [
   {
    "nom": "France Info/Impots",
    "etat": 200,
-   "ms": 999,
+   "ms": 1309,
    "vus": 3,
    "titres": 3,
    "dit": null
@@ -92,15 +92,15 @@
   {
    "nom": "France Info/Immobilier",
    "etat": 200,
-   "ms": 437,
-   "vus": 4,
+   "ms": 975,
+   "vus": 3,
    "titres": 3,
    "dit": null
   },
   {
    "nom": "France Info/Retraite",
    "etat": 200,
-   "ms": 1746,
+   "ms": 970,
    "vus": 3,
    "titres": 3,
    "dit": null
@@ -108,7 +108,7 @@
   {
    "nom": "Le Monde/Argent",
    "etat": 200,
-   "ms": 384,
+   "ms": 388,
    "vus": 8,
    "titres": 3,
    "dit": null
@@ -116,7 +116,7 @@
   {
    "nom": "Capital/Votre argent",
    "etat": 200,
-   "ms": 541,
+   "ms": 330,
    "vus": 4,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://feed.prismamediadigital.com/v1/cap/rss?limit=20&categories=votre-argent"
@@ -124,23 +124,23 @@
   {
    "nom": "MoneyVox",
    "etat": 200,
-   "ms": 159,
-   "vus": 6,
+   "ms": 104,
+   "vus": 5,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://www.moneyvox.fr/actu/rss.php"
   },
   {
    "nom": "France Info/Economie",
    "etat": 200,
-   "ms": 443,
-   "vus": 18,
+   "ms": 637,
+   "vus": 13,
    "titres": 3,
    "dit": null
   },
   {
    "nom": "Le Monde/Economie",
    "etat": 200,
-   "ms": 337,
+   "ms": 409,
    "vus": 20,
    "titres": 1,
    "dit": null
