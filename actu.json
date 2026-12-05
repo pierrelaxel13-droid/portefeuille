@@ -1,28 +1,40 @@
 {
  "lignes": [
   {
+   "titre": "Assurance vie : le Sénat va-t-il raboter l’héritage des enfants ? La chronique de Jean-Jacques Manceau",
+   "lien": "https://www.capital.fr/votre-argent/assurance-vie-le-senat-va-t-il-raboter-lheritage-des-enfants-la-chronique-de-jean-jacques-manceau-1532409",
+   "source": "Capital",
+   "date": "2026-12-05T08:00:00.000Z"
+  },
+  {
+   "titre": "REPORTAGE. \"Le prix du bois est plus stable que celui du gaz\" : à Angers, les réseaux de chaleur s'étendent dans les HLM pour maîtriser les factures de chauffage",
+   "lien": "https://www.franceinfo.fr/environnement/actions-ecologiques/en-toute-sobriete-face-a-la-crise-climatique/reportage-le-prix-du-bois-est-plus-stable-que-celui-du-gaz-a-angers-les-reseaux-de-chaleur-s-etendent-dans-les-hlm-pour-maitriser-les-factures-de-chauffage_8300979.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
+   "source": "France Info",
+   "date": "2026-12-05T05:58:51.000Z"
+  },
+  {
+   "titre": "« Quel sera le prochain taux du livret A en février 2027 ? »",
+   "lien": "https://www.moneyvox.fr/livret-a/actualites/111573/quel-sera-le-prochain-taux-du-livret-a-en-fevrier-2027",
+   "source": "MoneyVox",
+   "date": "2026-12-05T05:30:09.000Z"
+  },
+  {
+   "titre": "Donation familiale : 300 000 euros sans impôts, l'exonération temporaire s'achève au 31 décembre 2026",
+   "lien": "https://www.moneyvox.fr/impot/actualites/111571/donation-familiale-300-000-euros-sans-impots-exoneration-temporaire-s-acheve-au-31-decembre-2026",
+   "source": "MoneyVox",
+   "date": "2026-12-05T04:00:09.000Z"
+  },
+  {
    "titre": "Le bitcoin chute sous les 50.000 dollars, une première depuis 2024",
    "lien": "https://www.moneyvox.fr/placement/actualites/111582/le-bitcoin-chute-sous-les-50000-dollars-une-premiere-depuis-2024",
    "source": "MoneyVox",
    "date": "2026-12-04T22:25:28.000Z"
   },
   {
-   "titre": "Après la BCE, Christine Lagarde prend les rênes du Forum économique mondial",
-   "lien": "https://www.moneyvox.fr/banque/actualites/111581/apres-la-bce-christine-lagarde-prend-les-renes-du-forum-economique-mondial",
-   "source": "MoneyVox",
-   "date": "2026-12-04T22:24:11.000Z"
-  },
-  {
    "titre": "Immobilier : jusqu'où les agences peuvent-elles utiliser l'IA pour mettre en valeur des biens ?",
    "lien": "https://www.franceinfo.fr/internet/intelligence-artificielle/immobilier-jusqu-ou-les-agences-peuvent-elles-utiliser-l-ia-pour-mettre-en-valeur-des-biens_8315436.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
    "source": "France Info",
    "date": "2026-12-04T22:02:48.000Z"
-  },
-  {
-   "titre": "Allocation retraite disparue, plafond du Livret A indexé sur l'inflation : les 3 infos argent du 4 décembre",
-   "lien": "https://www.moneyvox.fr/votre-argent/actualites/111577/allocation-retraite-disparue-plafond-du-livret-a-indexe-sur-inflation-les-3-infos-argent-du-4-decembre",
-   "source": "MoneyVox",
-   "date": "2026-12-04T19:00:09.000Z"
   },
   {
    "titre": "La planète finance bousculée par les cyberattaques dopées à l’IA : « C’est une course contre la montre entre les banques et leurs attaquants »",
@@ -41,18 +53,6 @@
    "lien": "https://www.franceinfo.fr/economie/impots/des-milliers-d-ultra-riches-francais-echappent-ils-a-l-impot-sur-le-revenu_8313870.html#xtor=RSS-3-%5Beconomie%2Fimpots%5D",
    "source": "France Info",
    "date": "2026-12-04T10:40:21.000Z"
-  },
-  {
-   "titre": "VIDEO. Au printemps 2024, un \"deal\" entre le ministre de l'Économie et des Finances Bruno Le Maire et Emmanuel Macron, au détriment de la dette publique",
-   "lien": "https://www.franceinfo.fr/replay-magazine/france-2/complement-d-enquete/video-au-printemps-2024-un-deal-entre-le-ministre-de-l-economie-et-des-finances-bruno-le-maire-et-emmanuel-macron-au-detriment-de-la-dette-publique_8311608.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "France Info",
-   "date": "2026-12-04T10:02:04.000Z"
-  },
-  {
-   "titre": "Liquidation de NovAsco, ex-Ascometal : 466 licenciés réclament à leur ex-actionnaire entre 20 000 et 40 000 euros de préjudice",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/04/liquidation-de-novasco-ex-ascometal-466-licencies-reclament-a-leur-ex-actionnaire-entre-20-000-et-40-000-euros-de-prejudice_6818207_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-04T09:30:08.000Z"
   },
   {
    "titre": "Budget 2027 : \"La réforme de l'abattement de 10 % est indispensable\", estime David Amiel à propos de la fiscalité des retraités",
@@ -79,12 +79,12 @@
   "Capital",
   "MoneyVox"
  ],
- "fait": "2026-12-04T23:08:47.265Z",
+ "fait": "2026-12-05T15:29:54.640Z",
  "flux": [
   {
    "nom": "France Info/Impots",
    "etat": 200,
-   "ms": 963,
+   "ms": 999,
    "vus": 3,
    "titres": 3,
    "dit": null
@@ -92,7 +92,7 @@
   {
    "nom": "France Info/Immobilier",
    "etat": 200,
-   "ms": 980,
+   "ms": 437,
    "vus": 4,
    "titres": 3,
    "dit": null
@@ -100,7 +100,7 @@
   {
    "nom": "France Info/Retraite",
    "etat": 200,
-   "ms": 2464,
+   "ms": 1746,
    "vus": 3,
    "titres": 3,
    "dit": null
@@ -108,41 +108,41 @@
   {
    "nom": "Le Monde/Argent",
    "etat": 200,
-   "ms": 337,
-   "vus": 7,
+   "ms": 384,
+   "vus": 8,
    "titres": 3,
    "dit": null
   },
   {
    "nom": "Capital/Votre argent",
    "etat": 200,
-   "ms": 349,
-   "vus": 5,
+   "ms": 541,
+   "vus": 4,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://feed.prismamediadigital.com/v1/cap/rss?limit=20&categories=votre-argent"
   },
   {
    "nom": "MoneyVox",
    "etat": 200,
-   "ms": 108,
-   "vus": 3,
+   "ms": 159,
+   "vus": 6,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://www.moneyvox.fr/actu/rss.php"
   },
   {
    "nom": "France Info/Economie",
    "etat": 200,
-   "ms": 524,
-   "vus": 14,
+   "ms": 443,
+   "vus": 18,
    "titres": 3,
    "dit": null
   },
   {
    "nom": "Le Monde/Economie",
    "etat": 200,
-   "ms": 358,
+   "ms": 337,
    "vus": 20,
-   "titres": 2,
+   "titres": 1,
    "dit": null
   }
  ]
