@@ -1,6 +1,12 @@
 {
  "lignes": [
   {
+   "titre": "Entre Noël et Nouvel An, pensez à anticiper vos virements bancaires",
+   "lien": "https://www.capital.fr/votre-argent/entre-noel-et-nouvel-an-pensez-a-anticiper-vos-virements-bancaires-1532455",
+   "source": "Capital",
+   "date": "2026-12-06T17:27:55.000Z"
+  },
+  {
    "titre": "Après la mort d’un proche, quelles sont les étapes pour régler la succession ?",
    "lien": "https://www.lemonde.fr/argent/article/2026/12/06/apres-la-mort-d-un-proche-quelles-sont-les-etapes-pour-regler-la-succession_6818808_1657007.html",
    "source": "Le Monde",
@@ -49,12 +55,6 @@
    "date": "2026-12-06T05:00:29.000Z"
   },
   {
-   "titre": "Téléthon : vous donnez 100 euros ce soir, le fisc vous en rendra 66 si vous êtes imposable",
-   "lien": "https://www.capital.fr/votre-argent/telethon-vous-donnez-100-euros-ce-soir-le-fisc-vous-en-rendra-66-si-vous-etes-imposable-1532444",
-   "source": "Capital",
-   "date": "2026-12-05T18:02:44.000Z"
-  },
-  {
    "titre": "Crédit immobilier : avec la hausse des taux, comment emprunter avec méthode ?",
    "lien": "https://www.franceinfo.fr/replay-radio/info-immobilier/credit-immobilier-avec-la-hausse-des-taux-comment-emprunter-avec-methode_8293148.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
    "source": "France Info",
@@ -79,12 +79,12 @@
   "Capital",
   "MoneyVox"
  ],
- "fait": "2026-12-06T15:32:42.900Z",
+ "fait": "2026-12-06T22:44:36.899Z",
  "flux": [
   {
    "nom": "France Info/Impots",
    "etat": 200,
-   "ms": 1055,
+   "ms": 1486,
    "vus": 3,
    "titres": 3,
    "dit": null
@@ -92,7 +92,7 @@
   {
    "nom": "France Info/Immobilier",
    "etat": 200,
-   "ms": 767,
+   "ms": 1279,
    "vus": 3,
    "titres": 3,
    "dit": null
@@ -100,7 +100,7 @@
   {
    "nom": "France Info/Retraite",
    "etat": 200,
-   "ms": 1076,
+   "ms": 859,
    "vus": 3,
    "titres": 3,
    "dit": null
@@ -108,15 +108,15 @@
   {
    "nom": "Le Monde/Argent",
    "etat": 200,
-   "ms": 519,
-   "vus": 4,
+   "ms": 425,
+   "vus": 5,
    "titres": 3,
    "dit": null
   },
   {
    "nom": "Capital/Votre argent",
    "etat": 200,
-   "ms": 144,
+   "ms": 511,
    "vus": 3,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://feed.prismamediadigital.com/v1/cap/rss?limit=20&categories=votre-argent"
@@ -124,7 +124,7 @@
   {
    "nom": "MoneyVox",
    "etat": 200,
-   "ms": 102,
+   "ms": 162,
    "vus": 3,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://www.moneyvox.fr/actu/rss.php"
@@ -132,15 +132,15 @@
   {
    "nom": "France Info/Economie",
    "etat": 200,
-   "ms": 459,
-   "vus": 18,
-   "titres": 3,
+   "ms": 1190,
+   "vus": 20,
+   "titres": 2,
    "dit": null
   },
   {
    "nom": "Le Monde/Economie",
    "etat": 200,
-   "ms": 309,
+   "ms": 360,
    "vus": 20,
    "titres": 2,
    "dit": null
