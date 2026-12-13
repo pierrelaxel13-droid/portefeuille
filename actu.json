@@ -1,6 +1,24 @@
 {
  "lignes": [
   {
+   "titre": "Livret A-tomique, super taux assurance vie 2026... Les 5 infos argent de la semaine",
+   "lien": "https://www.moneyvox.fr/votre-argent/actualites/111662/livret-a-tomique-super-taux-assurance-vie-2026-les-5-infos-argent-de-la-semaine",
+   "source": "MoneyVox",
+   "date": "2026-12-13T08:00:09.000Z"
+  },
+  {
+   "titre": "LDDS en double : la fin de la combine des livrets réglementés. La chronique de Jean-Jacques Manceau",
+   "lien": "https://www.capital.fr/votre-argent/ldds-en-double-la-fin-de-la-combine-des-livrets-reglementes-la-chronique-de-jean-jacques-manceau-1532516",
+   "source": "Capital",
+   "date": "2026-12-13T08:00:00.000Z"
+  },
+  {
+   "titre": "PEA : changer de banque ou de courtier, un transfert qui peut virer au parcours du combattant",
+   "lien": "https://www.lemonde.fr/argent/article/2026/12/13/pea-changer-de-banque-ou-de-courtier-un-transfert-qui-peut-virer-au-parcours-du-combattant_6821343_1657007.html",
+   "source": "Le Monde",
+   "date": "2026-12-13T05:00:09.000Z"
+  },
+  {
    "titre": "« Le bitcoin pourrait devoir s’appuyer sur des mécanismes de coordination qu’il avait voulu dépasser »",
    "lien": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-pourrait-devoir-s-appuyer-sur-des-mecanismes-de-coordination-qu-il-avait-voulu-depasser_6821191_3232.html",
    "source": "Le Monde",
@@ -49,28 +67,10 @@
    "date": "2026-12-12T05:30:11.000Z"
   },
   {
-   "titre": "Impôts : forte hausse du taux de CSG à 9,2% au 1er janvier 2027, qui est concerné ?",
-   "lien": "https://www.moneyvox.fr/impot/actualites/111689/impots-forte-hausse-du-taux-de-csg-a-9-2-au-1er-janvier-2027-qui-est-concerne",
-   "source": "MoneyVox",
-   "date": "2026-12-12T05:15:09.000Z"
-  },
-  {
    "titre": "Mobilité bancaire : une nouvelle façon de changer de banque, sans la quitter",
    "lien": "https://www.lemonde.fr/argent/article/2026/12/12/mobilite-bancaire-une-nouvelle-facon-de-changer-de-banque-sans-la-quitter_6821120_1657007.html",
    "source": "Le Monde",
    "date": "2026-12-12T05:00:59.000Z"
-  },
-  {
-   "titre": "Assurance-vie : les 152 500 euros transmis sans impôt finalement sauvés, le gouvernement enterre le rabot du Sénat",
-   "lien": "https://www.capital.fr/votre-argent/assurance-vie-les-152-500-euros-transmis-sans-impot-finalement-sauves-le-gouvernement-enterre-le-rabot-du-senat-1532608",
-   "source": "Capital",
-   "date": "2026-12-11T21:34:36.000Z"
-  },
-  {
-   "titre": "Assurance-vie : le rapporteur du budget veut sauver les 152 500 euros transmis sans impôt, rabotés par le Sénat",
-   "lien": "https://www.capital.fr/votre-argent/assurance-vie-le-rapporteur-du-budget-veut-sauver-les-152-500-euros-transmis-sans-impot-rabotes-par-le-senat-1532604",
-   "source": "Capital",
-   "date": "2026-12-11T18:16:13.000Z"
   }
  ],
  "sources": [
@@ -79,12 +79,12 @@
   "Capital",
   "MoneyVox"
  ],
- "fait": "2026-12-12T21:58:17.309Z",
+ "fait": "2026-12-13T21:19:45.786Z",
  "flux": [
   {
    "nom": "France Info/Impots",
    "etat": 200,
-   "ms": 1030,
+   "ms": 1314,
    "vus": 3,
    "titres": 3,
    "dit": null
@@ -92,7 +92,7 @@
   {
    "nom": "France Info/Immobilier",
    "etat": 200,
-   "ms": 1043,
+   "ms": 913,
    "vus": 9,
    "titres": 3,
    "dit": null
@@ -100,7 +100,7 @@
   {
    "nom": "France Info/Retraite",
    "etat": 200,
-   "ms": 1229,
+   "ms": 1604,
    "vus": 3,
    "titres": 3,
    "dit": null
@@ -108,40 +108,40 @@
   {
    "nom": "Le Monde/Argent",
    "etat": 200,
-   "ms": 120,
-   "vus": 5,
+   "ms": 231,
+   "vus": 4,
    "titres": 3,
    "dit": null
   },
   {
    "nom": "Capital/Votre argent",
    "etat": 200,
-   "ms": 970,
-   "vus": 6,
+   "ms": 739,
+   "vus": 4,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://feed.prismamediadigital.com/v1/cap/rss?limit=20&categories=votre-argent"
   },
   {
    "nom": "MoneyVox",
    "etat": 200,
-   "ms": 177,
-   "vus": 4,
+   "ms": 132,
+   "vus": 7,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://www.moneyvox.fr/actu/rss.php"
   },
   {
    "nom": "France Info/Economie",
    "etat": 200,
-   "ms": 218,
-   "vus": 6,
+   "ms": 520,
+   "vus": 17,
    "titres": 3,
    "dit": null
   },
   {
    "nom": "Le Monde/Economie",
    "etat": 200,
-   "ms": 132,
-   "vus": 12,
+   "ms": 230,
+   "vus": 17,
    "titres": 3,
    "dit": null
   }
