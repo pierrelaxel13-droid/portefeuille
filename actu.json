@@ -1,40 +1,64 @@
 {
  "lignes": [
   {
-   "titre": "Impôts, retraite, PTZ, donations... Tout ce que change finalement le budget 2027 suite au 49.3",
-   "lien": "https://www.moneyvox.fr/impot/actualites/111729/impots-retraite-ptz-donations-tout-ce-que-change-finalement-le-budget-2027-suite-au-493",
+   "titre": "Entrées en Bourse : les montants levés ont plus que doublé en 2026 dans le monde grâce à l'IA",
+   "lien": "https://www.moneyvox.fr/bourse/actualites/111767/entrees-en-bourse-les-montants-leves-ont-plus-que-double-en-2026-dans-le-monde-grace-a-ia",
    "source": "MoneyVox",
-   "date": "2026-12-16T16:10:09.000Z"
+   "date": "2026-12-17T12:21:58.000Z"
   },
   {
-   "titre": "Livret A, LEP : après février, une deuxième hausse des taux est-elle possible en 2027 ?",
-   "lien": "https://www.moneyvox.fr/livret-a/actualites/111752/livret-a-lep-apres-fevrier-une-deuxieme-hausse-des-taux-est-elle-possible-en-2027",
+   "titre": "Groupe Crédit Agricole : Linxo victime d'un vol de données, 400 000 personnes « potentiellement concernées »",
+   "lien": "https://www.moneyvox.fr/banque/actualites/111765/groupe-credit-agricole-linxo-victime-un-vol-de-donnees-400-000-personnes-potentiellement-concernees",
    "source": "MoneyVox",
-   "date": "2026-12-16T16:00:09.000Z"
+   "date": "2026-12-17T11:26:07.000Z"
   },
   {
-   "titre": "Pas d’embellie en vue pour l’économie française en 2027, sur laquelle devraient peser les incertitudes liées à la présidentielle, la baisse du pouvoir d’achat, la remontée du chômage et le coût de la dette",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/16/pas-d-embellie-en-vue-pour-l-economie-francaise-en-2027-sur-laquelle-devraient-peser-les-incertitudes-liees-a-la-presidentielle-la-baisse-du-pouvoir-d-achat-la-remontee-du-chomage-et-le-cout-de-la-dette_6822231_3234.html",
+   "titre": "Rachat de crédits : comment simplifier son budget grâce au regroupement de prêts avec Oney ?",
+   "lien": "https://www.moneyvox.fr/credit/actualites/111761/rachat-de-credits-comment-simplifier-son-budget-grace-au-regroupement-de-prets-avec-oney",
+   "source": "MoneyVox",
+   "date": "2026-12-17T10:46:31.000Z"
+  },
+  {
+   "titre": "La banque LCL sanctionnée par une amende de 7 millions d’euros de l’AMF pour des manquements dans la gestion sous mandat",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/17/la-banque-lcl-sanctionnee-par-une-amende-de-7-millions-d-euros-de-l-amf-pour-des-manquements-dans-la-gestion-sous-mandat_6822525_3234.html",
    "source": "Le Monde",
-   "date": "2026-12-16T16:00:09.000Z"
+   "date": "2026-12-17T09:56:23.000Z"
+  },
+  {
+   "titre": "REPORTAGE. \"Les gendarmes ont découvert 869 kg de coquilles Saint-Jacques en surplus\" : dans les coulisses du marché noir de \"l'or blanc\"",
+   "lien": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-les-gendarmes-ont-decouvert-869-kg-de-coquilles-saint-jacques-en-surplus-dans-les-coulisses-du-marche-noir-de-l-or-blanc_8311950.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "France Info",
+   "date": "2026-12-17T06:14:43.000Z"
+  },
+  {
+   "titre": "Introduction en Bourse (IPO) : comment acheter des actions quand on est particulier",
+   "lien": "https://www.capital.fr/votre-argent/introduction-en-bourse-ipo-comment-acheter-des-actions-quand-on-est-particulier-1532693",
+   "source": "Capital",
+   "date": "2026-12-17T05:45:00.000Z"
+  },
+  {
+   "titre": "L’économiste espagnol Pablo Hernandez de Cos formellement nommé à la présidence de la BCE",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/17/l-economiste-espagnol-pablo-hernandez-de-cos-formellement-nomme-a-la-presidence-de-la-bce_6822284_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-16T23:07:42.000Z"
+  },
+  {
+   "titre": "Sébastien Lecornu active deux derniers 49.3 sur le budget de l'Etat et le budget de la Sécu pour 2027, leur adoption définitive attendue vendredi",
+   "lien": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-active-deux-derniers-49-3-sur-le-budget-de-l-etat-et-le-budget-de-la-secu-pour-2027-leur-adoption-definitive-attendue-vendredi_8332641.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "France Info",
+   "date": "2026-12-16T21:52:36.000Z"
+  },
+  {
+   "titre": "L'or, un placement qui profitera du choc de l'informatique quantique sur le bitcoin et les cryptos ?",
+   "lien": "https://www.capital.fr/votre-argent/l-or-un-placement-qui-profitera-du-choc-de-l-informatique-quantique-sur-le-bitcoin-et-les-cryptos-1532680",
+   "source": "Capital",
+   "date": "2026-12-16T18:00:00.000Z"
   },
   {
    "titre": "Immobilier : les logements neufs trouvent de moins en moins d'acheteurs",
    "lien": "https://www.franceinfo.fr/economie/immobilier/immobilier-les-logements-neufs-trouvent-de-moins-en-moins-d-acheteurs_8332044.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
    "source": "France Info",
    "date": "2026-12-16T15:38:08.000Z"
-  },
-  {
-   "titre": "Fin de l'avantage fiscal pour les frais de scolarité, allocation de rentrée scolaire... Le gouvernement cible aussi les familles pour faire des économies",
-   "lien": "https://www.franceinfo.fr/economie/pouvoir-achat/fin-de-l-avantage-fiscal-pour-les-frais-de-scolarite-allocation-de-rentree-scolaire-le-gouvernement-cible-aussi-les-familles-pour-faire-des-economies_8331990.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "France Info",
-   "date": "2026-12-16T14:41:27.000Z"
-  },
-  {
-   "titre": "Le Japon supprime pour deux ans la TVA alimentaire",
-   "lien": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/le-japon-supprime-pour-deux-ans-la-tva-alimentaire_8310306.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "France Info",
-   "date": "2026-12-16T12:19:32.000Z"
   },
   {
    "titre": "Location touristique : pourquoi multiplier les plateformes peut augmenter votre imposition",
@@ -47,30 +71,6 @@
    "lien": "https://www.capital.fr/votre-argent/enfant-au-college-au-lycee-ou-a-la-fac-cette-reduction-d-impot-devrait-disparaitre-avec-le-budget-2027-1532714",
    "source": "Capital",
    "date": "2026-12-16T11:31:27.000Z"
-  },
-  {
-   "titre": "Dans l’affaire « Cumcum », une fraude à l’impôt sur les dividendes, une victoire nette pour l’administration fiscale face à la Société générale",
-   "lien": "https://www.lemonde.fr/les-decodeurs/article/2026/12/16/affaire-cumcum-l-administration-fiscale-confortee-face-a-la-societe-generale_6822187_4355770.html",
-   "source": "Le Monde",
-   "date": "2026-12-16T11:30:05.000Z"
-  },
-  {
-   "titre": "Cdiscount victime d'une cyberattaque, les données bancaires des clients non compromises",
-   "lien": "https://www.moneyvox.fr/votre-argent/actualites/111749/cdiscount-victime-une-cyberattaque-les-donnees-bancaires-des-clients-non-compromises",
-   "source": "MoneyVox",
-   "date": "2026-12-16T11:09:29.000Z"
-  },
-  {
-   "titre": "Épargne salariale : vous pourriez débloquer jusqu'à 7 500 euros en 2027, sans justificatif d'achat",
-   "lien": "https://www.capital.fr/votre-argent/epargne-salariale-vous-pourriez-debloquer-jusqu-a-7-500-euros-en-2027-sans-justificatif-d-achat-1532702",
-   "source": "Capital",
-   "date": "2026-12-16T09:33:16.000Z"
-  },
-  {
-   "titre": "« Jamais je n’aurais imaginé perdre autant d’argent ! » Pourquoi une trentaine d’épargnants portent plainte contre Crédit mutuel Arkéa et Praemia REIM",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/16/jamais-je-n-aurais-imagine-perdre-autant-d-argent-pourquoi-une-trentaine-d-epargnants-portent-plainte-contre-credit-mutuel-arkea-et-praemia-reim_6822155_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-16T07:00:11.000Z"
   }
  ],
  "sources": [
@@ -79,28 +79,28 @@
   "Capital",
   "MoneyVox"
  ],
- "fait": "2026-12-16T17:01:45.926Z",
+ "fait": "2026-12-17T12:50:48.749Z",
  "flux": [
   {
    "nom": "France Info/Impots",
    "etat": 200,
-   "ms": 1004,
-   "vus": 3,
+   "ms": 1246,
+   "vus": 4,
    "titres": 3,
    "dit": null
   },
   {
    "nom": "France Info/Immobilier",
    "etat": 200,
-   "ms": 883,
-   "vus": 5,
+   "ms": 914,
+   "vus": 6,
    "titres": 3,
    "dit": null
   },
   {
    "nom": "France Info/Retraite",
    "etat": 200,
-   "ms": 1376,
+   "ms": 859,
    "vus": 4,
    "titres": 3,
    "dit": null
@@ -108,41 +108,41 @@
   {
    "nom": "Le Monde/Argent",
    "etat": 200,
-   "ms": 488,
-   "vus": 4,
+   "ms": 248,
+   "vus": 5,
    "titres": 3,
    "dit": null
   },
   {
    "nom": "Capital/Votre argent",
    "etat": 200,
-   "ms": 1034,
-   "vus": 6,
+   "ms": 887,
+   "vus": 3,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://feed.prismamediadigital.com/v1/cap/rss?limit=20&categories=votre-argent"
   },
   {
    "nom": "MoneyVox",
    "etat": 200,
-   "ms": 181,
-   "vus": 7,
+   "ms": 162,
+   "vus": 4,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://www.moneyvox.fr/actu/rss.php"
   },
   {
    "nom": "France Info/Economie",
    "etat": 200,
-   "ms": 538,
-   "vus": 9,
-   "titres": 3,
+   "ms": 392,
+   "vus": 19,
+   "titres": 2,
    "dit": null
   },
   {
    "nom": "Le Monde/Economie",
    "etat": 200,
-   "ms": 425,
-   "vus": 9,
-   "titres": 3,
+   "ms": 247,
+   "vus": 20,
+   "titres": 2,
    "dit": null
   }
  ]
