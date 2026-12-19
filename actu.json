@@ -1,6 +1,30 @@
 {
  "lignes": [
   {
+   "titre": "En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/19/en-coree-du-sud-la-grande-ruee-sur-les-calendriers-des-banques-censes-porter-chance_6823432_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-19T16:00:16.000Z"
+  },
+  {
+   "titre": "Immobilier, villes, architecture : conseils de lecture",
+   "lien": "https://www.franceinfo.fr/replay-radio/info-immobilier/immobilier-villes-architecture-conseils-de-lecture_8315556.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
+   "source": "France Info",
+   "date": "2026-12-19T16:00:02.000Z"
+  },
+  {
+   "titre": "Taxe foncière : cette petite ligne pourra grimper jusqu’à 60 euros par habitant avec le budget 2027",
+   "lien": "https://www.capital.fr/votre-argent/taxe-fonciere-cette-petite-ligne-pourra-grimper-jusqua-60-euros-par-habitant-avec-le-budget-2027-1532804",
+   "source": "Capital",
+   "date": "2026-12-19T15:58:38.000Z"
+  },
+  {
+   "titre": "Femmes et Bourse : pourquoi elles investissent moins que les hommes",
+   "lien": "https://www.capital.fr/votre-argent/femmes-et-bourse-pourquoi-elles-investissent-moins-que-les-hommes-1532776",
+   "source": "Capital",
+   "date": "2026-12-19T15:00:00.000Z"
+  },
+  {
    "titre": "Pour réduire les déficits et lutter contre l'inflation, risque-t-on d'étouffer la croissance économique ?",
    "lien": "https://www.franceinfo.fr/replay-radio/les-debats-de-l-eco/pour-reduire-les-deficits-et-lutter-contre-l-inflation-risque-t-on-d-etouffer-la-croissance-economique_8315592.html#xtor=RSS-3-%5Beconomie%5D",
    "source": "France Info",
@@ -17,18 +41,6 @@
    "lien": "https://www.franceinfo.fr/replay-radio/c-est-mon-budget/pour-les-fetes-les-virements-bancaires-classiques-marquent-une-pause_8315613.html#xtor=RSS-3-%5Beconomie%5D",
    "source": "France Info",
    "date": "2026-12-19T08:00:05.000Z"
-  },
-  {
-   "titre": "Un tiers des salariés (37%) ont un salaire net inférieur à celui qu'ils avaient en 2021, quand on prend on compte l'inflation",
-   "lien": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/un-tiers-des-salaries-37-ont-un-salaire-net-inferieur-a-celui-qu-ils-avaient-en-2021-quand-on-prend-on-compte-l-inflation_8315610.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "France Info",
-   "date": "2026-12-19T08:00:04.000Z"
-  },
-  {
-   "titre": "Placements 2027 : que faire de 10 000 euros ? La chronique de Jean-Jacques Manceau",
-   "lien": "https://www.capital.fr/votre-argent/placements-2027-que-faire-de-10-000-euros-la-chronique-de-jean-jacques-manceau-1532704",
-   "source": "Capital",
-   "date": "2026-12-19T08:00:00.000Z"
   },
   {
    "titre": "Éco-PTZ : ce que change le budget 2027 pour les crédits travaux",
@@ -55,22 +67,10 @@
    "date": "2026-12-18T21:48:37.000Z"
   },
   {
-   "titre": "«La banque n'est pas obligée de rembourser» : l'avertissement de Caroline Castets sur l'arnaque au faux conseiller",
-   "lien": "https://www.capital.fr/votre-argent/la-banque-n-est-pas-obligee-de-rembourser-l-avertissement-de-caroline-castets-sur-l-arnaque-au-faux-conseiller-1532770",
-   "source": "Capital",
-   "date": "2026-12-18T10:40:22.000Z"
-  },
-  {
    "titre": "Pourquoi la Banque centrale européenne relève pour la troisième fois de l'année ses taux d’intérêt",
    "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/pourquoi-la-banque-centrale-europeenne-releve-pour-la-troisieme-fois-de-l-annee-ses-taux-d-interet_8313486.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
    "source": "France Info",
    "date": "2026-12-18T07:00:01.000Z"
-  },
-  {
-   "titre": "Epargne non réclamée : quand les banques oublient de prévenir leurs clients",
-   "lien": "https://www.lemonde.fr/argent/article/2026/12/18/epargne-non-reclamee-quand-les-banques-oublient-de-prevenir-leurs-clients_6822769_1657007.html",
-   "source": "Le Monde",
-   "date": "2026-12-18T05:00:34.000Z"
   }
  ],
  "sources": [
@@ -79,12 +79,12 @@
   "Capital",
   "MoneyVox"
  ],
- "fait": "2026-12-19T11:53:13.901Z",
+ "fait": "2026-12-19T19:44:47.788Z",
  "flux": [
   {
    "nom": "France Info/Impots",
    "etat": 200,
-   "ms": 845,
+   "ms": 827,
    "vus": 8,
    "titres": 3,
    "dit": null
@@ -92,15 +92,15 @@
   {
    "nom": "France Info/Immobilier",
    "etat": 200,
-   "ms": 538,
-   "vus": 4,
+   "ms": 1352,
+   "vus": 3,
    "titres": 3,
    "dit": null
   },
   {
    "nom": "France Info/Retraite",
    "etat": 200,
-   "ms": 870,
+   "ms": 1252,
    "vus": 4,
    "titres": 3,
    "dit": null
@@ -108,7 +108,7 @@
   {
    "nom": "Le Monde/Argent",
    "etat": 200,
-   "ms": 454,
+   "ms": 289,
    "vus": 5,
    "titres": 3,
    "dit": null
@@ -116,7 +116,7 @@
   {
    "nom": "Capital/Votre argent",
    "etat": 200,
-   "ms": 341,
+   "ms": 772,
    "vus": 3,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://feed.prismamediadigital.com/v1/cap/rss?limit=20&categories=votre-argent"
@@ -124,7 +124,7 @@
   {
    "nom": "MoneyVox",
    "etat": 200,
-   "ms": 114,
+   "ms": 138,
    "vus": 3,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://www.moneyvox.fr/actu/rss.php"
@@ -132,17 +132,17 @@
   {
    "nom": "France Info/Economie",
    "etat": 200,
-   "ms": 532,
-   "vus": 10,
+   "ms": 1070,
+   "vus": 19,
    "titres": 3,
    "dit": null
   },
   {
    "nom": "Le Monde/Economie",
    "etat": 200,
-   "ms": 481,
+   "ms": 292,
    "vus": 20,
-   "titres": 1,
+   "titres": 2,
    "dit": null
   }
  ]
