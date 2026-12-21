@@ -1,16 +1,34 @@
 {
  "lignes": [
   {
+   "titre": "Après la hausse de la TVA, Canal+ ouvre la voie à une remise en cause des accords de financement du cinéma",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/21/apres-la-hausse-de-la-tva-canal-ouvre-la-voie-a-une-remise-en-cause-des-accords-de-financement-du-cinema_6824136_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-21T21:16:09.000Z"
+  },
+  {
+   "titre": "\"Suffisamment d'argent liquide pour les urgences\" : face à la hausse des cyberattaques bancaires, la BCE conseille d'avoir des espèces chez soi",
+   "lien": "https://www.franceinfo.fr/economie/suffisamment-d-argent-liquide-pour-les-urgences-face-a-la-hausse-des-cyberattaques-bancaires-la-bce-conseille-de-garder-des-especes-chez-soi_8339150.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "France Info",
+   "date": "2026-12-21T21:13:17.000Z"
+  },
+  {
+   "titre": "Ce qui change en janvier 2027, taux de CSG... Les 3 infos argent du jour",
+   "lien": "https://www.moneyvox.fr/votre-argent/actualites/111827/ce-qui-change-en-janvier-2027-taux-de-csg-les-3-infos-argent-du-jour",
+   "source": "MoneyVox",
+   "date": "2026-12-21T19:01:00.000Z"
+  },
+  {
+   "titre": "CAC 40 en hausse, Vinci plonge... Le Journal de la bourse du lundi 21 décembre 2026",
+   "lien": "https://www.moneyvox.fr/bourse/actualites/111835/cac-40-en-hausse-vinci-plonge-le-journal-de-la-bourse-du-lundi-21-decembre-2026",
+   "source": "MoneyVox",
+   "date": "2026-12-21T18:14:33.000Z"
+  },
+  {
    "titre": "Virement Agirc-Arrco décalé, assurance retraite, RSA : le calendrier des prestations en janvier 2027",
    "lien": "https://www.moneyvox.fr/votre-argent/actualites/111822/virement-agirc-arrco-decale-assurance-retraite-rsa-le-calendrier-des-prestations-en-janvier-2027",
    "source": "MoneyVox",
    "date": "2026-12-21T14:47:51.000Z"
-  },
-  {
-   "titre": "Cyberattaques : la BCE recommande de garder du liquide chez soi",
-   "lien": "https://www.moneyvox.fr/actu/111824/cyberattaques-la-bce-recommande-de-garder-du-liquide-chez-soi",
-   "source": "MoneyVox",
-   "date": "2026-12-21T14:45:47.000Z"
   },
   {
    "titre": "Un narcotrafiquant rattrapé par le fisc, qui lui réclame près de 5 millions d'euros issus du trafic qui l'a fait condamner",
@@ -25,22 +43,10 @@
    "date": "2026-12-21T14:00:02.000Z"
   },
   {
-   "titre": "Assurance retraite, Agirc-Arrco... Le nouveau barème officiel des taux de CSG en 2027",
-   "lien": "https://www.moneyvox.fr/retraite/actualites/111818/assurance-retraite-agirc-arrco-le-nouveau-bareme-officiel-des-taux-de-csg-en-2027",
-   "source": "MoneyVox",
-   "date": "2026-12-21T12:04:37.000Z"
-  },
-  {
    "titre": "Assurance-vie : les produits structurés, une martingale coûteuse",
    "lien": "https://www.lemonde.fr/argent/article/2026/12/21/assurance-vie-les-produits-structures-une-martingale-couteuse_6824076_1657007.html",
    "source": "Le Monde",
    "date": "2026-12-21T12:00:05.000Z"
-  },
-  {
-   "titre": "Orange confie à trois entreprises le recyclage de son impressionnante montagne de cuivre",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/21/orange-confie-a-trois-entreprises-le-recyclage-de-son-impressionnante-montagne-de-cuivre_6824064_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-21T10:00:12.000Z"
   },
   {
    "titre": "ETF de la semaine : émergents et monde entier à 0,15% de frais dans le PEA",
@@ -65,12 +71,6 @@
    "lien": "https://www.capital.fr/votre-argent/taxe-fonciere-cette-petite-ligne-pourra-grimper-jusqua-60-euros-par-habitant-avec-le-budget-2027-1532804",
    "source": "Capital",
    "date": "2026-12-19T15:58:38.000Z"
-  },
-  {
-   "titre": "Pourquoi la Banque centrale européenne relève pour la troisième fois de l'année ses taux d’intérêt",
-   "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/pourquoi-la-banque-centrale-europeenne-releve-pour-la-troisieme-fois-de-l-annee-ses-taux-d-interet_8313486.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
-   "source": "France Info",
-   "date": "2026-12-18T07:00:01.000Z"
   }
  ],
  "sources": [
@@ -79,12 +79,12 @@
   "Capital",
   "MoneyVox"
  ],
- "fait": "2026-12-21T14:55:50.104Z",
+ "fait": "2026-12-21T22:57:23.824Z",
  "flux": [
   {
    "nom": "France Info/Impots",
    "etat": 200,
-   "ms": 1250,
+   "ms": 922,
    "vus": 8,
    "titres": 3,
    "dit": null
@@ -92,7 +92,7 @@
   {
    "nom": "France Info/Immobilier",
    "etat": 200,
-   "ms": 826,
+   "ms": 536,
    "vus": 3,
    "titres": 3,
    "dit": null
@@ -100,7 +100,7 @@
   {
    "nom": "France Info/Retraite",
    "etat": 200,
-   "ms": 797,
+   "ms": 1363,
    "vus": 4,
    "titres": 3,
    "dit": null
@@ -108,7 +108,7 @@
   {
    "nom": "Le Monde/Argent",
    "etat": 200,
-   "ms": 293,
+   "ms": 144,
    "vus": 6,
    "titres": 3,
    "dit": null
@@ -116,7 +116,7 @@
   {
    "nom": "Capital/Votre argent",
    "etat": 200,
-   "ms": 492,
+   "ms": 860,
    "vus": 4,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://feed.prismamediadigital.com/v1/cap/rss?limit=20&categories=votre-argent"
@@ -124,7 +124,7 @@
   {
    "nom": "MoneyVox",
    "etat": 200,
-   "ms": 113,
+   "ms": 175,
    "vus": 4,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://www.moneyvox.fr/actu/rss.php"
@@ -132,16 +132,16 @@
   {
    "nom": "France Info/Economie",
    "etat": 200,
-   "ms": 461,
+   "ms": 308,
    "vus": 20,
-   "titres": 1,
+   "titres": 2,
    "dit": null
   },
   {
    "nom": "Le Monde/Economie",
    "etat": 200,
-   "ms": 291,
-   "vus": 3,
+   "ms": 142,
+   "vus": 7,
    "titres": 3,
    "dit": null
   }
