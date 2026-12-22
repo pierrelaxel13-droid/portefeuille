@@ -1,6 +1,24 @@
 {
  "lignes": [
   {
+   "titre": "Argent liquide : pourquoi la BCE recommande-t-elle d'en garder chez soi ?",
+   "lien": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/argent-liquide-pourquoi-la-bce-recommande-t-elle-d-en-garder-chez-soi_8340662.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "France Info",
+   "date": "2026-12-22T20:41:21.000Z"
+  },
+  {
+   "titre": "Danger pour le cinéma : la hausse de la TVA de Canal+ peut \"déstabiliser le système\", déplore un sénateur chargé de la culture",
+   "lien": "https://www.franceinfo.fr/culture/cinema/danger-pour-le-cinema-la-hausse-de-la-tva-de-canal-peut-destabiliser-le-systeme-deplore-un-senateur-charge-de-la-culture_8340341.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "France Info",
+   "date": "2026-12-22T16:55:54.000Z"
+  },
+  {
+   "titre": "À Toulouse, un \"permis de louer\", une autorisation délivrée par la ville pour améliorer le logement",
+   "lien": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/a-toulouse-un-permis-de-louer-une-autorisation-delivree-par-la-ville-pour-ameliorer-le-logement_8340164.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
+   "source": "France Info",
+   "date": "2026-12-22T14:56:08.000Z"
+  },
+  {
    "titre": "Le Congrès de Nouvelle-Calédonie vote des réformes des retraites et de l'Assurance-maladie dans l'archipel",
    "lien": "https://www.franceinfo.fr/france/nouvelle-caledonie-iles-loyaute/le-congres-de-nouvelle-caledonie-vote-des-reformes-pour-sauver-les-comptes-sociaux_8339891.html#xtor=RSS-3-%5Beconomie%2Fretraite%5D",
    "source": "France Info",
@@ -31,22 +49,10 @@
    "date": "2026-12-22T10:08:19.000Z"
   },
   {
-   "titre": "Cyberattaques contre des banques : la BCE conseille de conserver de l'argent liquide chez soi",
-   "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaques-contre-des-banques-la-bce-conseille-de-conserver-de-l-argent-liquide-chez-soi_8339822.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "France Info",
-   "date": "2026-12-22T10:06:34.000Z"
-  },
-  {
    "titre": "Votre argent ne disparaîtra pas, mais gardez du liquide, prévient une responsable de la Banque centrale européenne",
    "lien": "https://www.capital.fr/votre-argent/votre-argent-ne-disparaitra-pas-mais-gardez-du-liquide-previent-une-responsable-de-la-banque-centrale-europeenne-1532845",
    "source": "Capital",
    "date": "2026-12-22T09:13:07.000Z"
-  },
-  {
-   "titre": "TEMOIGNAGES. \"Je mettrai de l'argent sous le matelas\" : avec la multiplication des cyberattaques dans les banques, les usagers réfléchissent à de nouvelles habitudes",
-   "lien": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/je-mettrai-de-l-argent-sous-le-matelas-avec-la-multiplication-des-cyberattaques-dans-les-banques-faut-il-stocker-de-l-argent-liquide_8339036.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "France Info",
-   "date": "2026-12-22T05:19:42.000Z"
   },
   {
    "titre": "Epargne-retraite : le PER, une protection en cas d’accident de la vie",
@@ -65,12 +71,6 @@
    "lien": "https://www.franceinfo.fr/societe/justice/un-narcotrafiquant-rattrape-par-le-fisc-qui-lui-reclame-pres-de-5-millions-d-euros-issus-du-trafic-qui-l-a-fait-condamner_8338697.html#xtor=RSS-3-%5Beconomie%2Fimpots%5D",
    "source": "France Info",
    "date": "2026-12-21T14:10:56.000Z"
-  },
-  {
-   "titre": "Derrière les investissements en cryptomonnaies, de jeunes hommes toujours aussi convaincus par la performance du bitcoin",
-   "lien": "https://www.lemonde.fr/argent/article/2026/12/21/derriere-les-investissements-en-cryptomonnaies-de-jeunes-hommes-toujours-aussi-convaincus-par-la-performance-du-bitcoin_6824084_1657007.html",
-   "source": "Le Monde",
-   "date": "2026-12-21T14:00:02.000Z"
   }
  ],
  "sources": [
@@ -79,12 +79,12 @@
   "Capital",
   "MoneyVox"
  ],
- "fait": "2026-12-22T13:51:59.625Z",
+ "fait": "2026-12-22T21:23:50.630Z",
  "flux": [
   {
    "nom": "France Info/Impots",
    "etat": 200,
-   "ms": 1465,
+   "ms": 910,
    "vus": 8,
    "titres": 3,
    "dit": null
@@ -92,7 +92,7 @@
   {
    "nom": "France Info/Immobilier",
    "etat": 200,
-   "ms": 636,
+   "ms": 501,
    "vus": 3,
    "titres": 3,
    "dit": null
@@ -100,7 +100,7 @@
   {
    "nom": "France Info/Retraite",
    "etat": 200,
-   "ms": 797,
+   "ms": 1286,
    "vus": 4,
    "titres": 3,
    "dit": null
@@ -108,7 +108,7 @@
   {
    "nom": "Le Monde/Argent",
    "etat": 200,
-   "ms": 435,
+   "ms": 279,
    "vus": 3,
    "titres": 3,
    "dit": null
@@ -116,7 +116,7 @@
   {
    "nom": "Capital/Votre argent",
    "etat": 200,
-   "ms": 729,
+   "ms": 516,
    "vus": 4,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://feed.prismamediadigital.com/v1/cap/rss?limit=20&categories=votre-argent"
@@ -124,25 +124,25 @@
   {
    "nom": "MoneyVox",
    "etat": 200,
-   "ms": 143,
-   "vus": 7,
+   "ms": 151,
+   "vus": 10,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://www.moneyvox.fr/actu/rss.php"
   },
   {
    "nom": "France Info/Economie",
    "etat": 200,
-   "ms": 616,
-   "vus": 18,
+   "ms": 511,
+   "vus": 9,
    "titres": 3,
    "dit": null
   },
   {
    "nom": "Le Monde/Economie",
    "etat": 200,
-   "ms": 434,
-   "vus": 14,
-   "titres": 3,
+   "ms": 334,
+   "vus": 20,
+   "titres": 2,
    "dit": null
   }
  ]
