@@ -1,28 +1,40 @@
 {
  "lignes": [
   {
+   "titre": "Les réductions d'impôt pour les parents de collégiens, de lycéens et d'étudiants supprimées en 2027",
+   "lien": "https://www.moneyvox.fr/impot/actualites/111710/les-reductions-impot-pour-les-parents-de-collegiens-de-lyceens-et-etudiants-supprimees-en-2027",
+   "source": "MoneyVox",
+   "date": "2026-12-25T09:17:57.000Z"
+  },
+  {
+   "titre": "Lyon instaure une taxe jusqu’à 60% pour remettre les logements vacants sur le marché",
+   "lien": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/lyon-instaure-une-taxe-jusqu-a-60-pour-remettre-les-logements-vacants-sur-le-marche_8343986.html#xtor=RSS-3-%5Beconomie%2Fimpots%5D",
+   "source": "France Info",
+   "date": "2026-12-25T08:59:11.000Z"
+  },
+  {
+   "titre": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-25T07:00:04.000Z"
+  },
+  {
+   "titre": "Assurance vie, Livret A, PEL... Où placer l'argent reçu par vos enfants à Noël ?",
+   "lien": "https://www.moneyvox.fr/placement/actualites/111854/assurance-vie-livret-a-pel-ou-placer-argent-recu-par-vos-enfants-a-noel",
+   "source": "MoneyVox",
+   "date": "2026-12-25T04:01:00.000Z"
+  },
+  {
    "titre": "Virements instantanés bloqués à Noël, nouveau taux du PEL, plafonds de la CAF... Les 3 infos argent du jour",
    "lien": "https://www.moneyvox.fr/votre-argent/actualites/111895/virements-instantanes-bloques-a-noel-nouveau-taux-du-pel-plafonds-de-la-caf-les-3-infos-argent-du-jour",
    "source": "MoneyVox",
    "date": "2026-12-24T19:01:00.000Z"
   },
   {
-   "titre": "Rallye de Noël pour le CAC 40 : le Journal de la bourse du jeudi 24 décembre 2026",
-   "lien": "https://www.moneyvox.fr/bourse/actualites/111897/rallye-de-noel-pour-le-cac-40-le-journal-de-la-bourse-du-jeudi-24-decembre-2026",
-   "source": "MoneyVox",
-   "date": "2026-12-24T17:40:34.000Z"
-  },
-  {
    "titre": "En Suisse, Lugano, la capitale européenne du bitcoin secouée par la crise des cryptomonnaies",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/24/en-suisse-lugano-la-capitale-europeenne-du-bitcoin-secouee-par-la-crise-des-cryptomonnaies_6825095_3234.html",
    "source": "Le Monde",
    "date": "2026-12-24T14:00:06.000Z"
-  },
-  {
-   "titre": "Malgré un cadeau de Noël, le CAC 40 est toujours à la traîne",
-   "lien": "https://www.moneyvox.fr/bourse/actualites/111893/malgre-un-cadeau-de-noel-le-cac-40-est-toujours-a-la-traine",
-   "source": "MoneyVox",
-   "date": "2026-12-24T13:52:36.000Z"
   },
   {
    "titre": "Impôts : votre compte sera débité lundi 28 décembre si vous êtes dans l'un de ces deux cas, vérifiez votre solde",
@@ -43,12 +55,6 @@
    "date": "2026-12-24T07:01:31.000Z"
   },
   {
-   "titre": "Avec un nouvel emprunt de 340 milliards d'euros, la dette française va battre un nouveau record en 2027",
-   "lien": "https://www.franceinfo.fr/replay-radio/le-brief-eco/avec-un-nouvel-emprunt-de-340-milliards-d-euros-la-dette-francaise-va-battre-un-nouveau-record-en-2027_8314548.html#xtor=RSS-3-%5Beconomie%5D",
-   "source": "France Info",
-   "date": "2026-12-24T06:37:04.000Z"
-  },
-  {
    "titre": "Impôt 2027 : ce que le budget final change pour trois foyers types",
    "lien": "https://www.capital.fr/votre-argent/impot-2027-ce-que-le-budget-final-change-pour-trois-foyers-types-1532866",
    "source": "Capital",
@@ -65,12 +71,6 @@
    "lien": "https://www.lemonde.fr/economie/article/2026/12/23/livret-a-les-retraits-se-poursuivent-en-novembre-les-epargnants-se-tournent-davantage-vers-des-assurances-vie_6824863_3234.html",
    "source": "Le Monde",
    "date": "2026-12-23T10:23:50.000Z"
-  },
-  {
-   "titre": "PEA : ce qu’il faut savoir avant de confier la gestion de son portefeuille à un professionnel",
-   "lien": "https://www.lemonde.fr/argent/article/2026/12/23/pea-ce-qu-il-faut-savoir-avant-de-confier-la-gestion-de-son-portefeuille-a-un-professionnel_6824841_1657007.html",
-   "source": "Le Monde",
-   "date": "2026-12-23T05:00:17.000Z"
   }
  ],
  "sources": [
@@ -79,12 +79,12 @@
   "Capital",
   "MoneyVox"
  ],
- "fait": "2026-12-24T21:14:41.550Z",
+ "fait": "2026-12-25T13:32:31.096Z",
  "flux": [
   {
    "nom": "France Info/Impots",
    "etat": 200,
-   "ms": 1229,
+   "ms": 1048,
    "vus": 8,
    "titres": 3,
    "dit": null
@@ -92,7 +92,7 @@
   {
    "nom": "France Info/Immobilier",
    "etat": 200,
-   "ms": 975,
+   "ms": 1115,
    "vus": 4,
    "titres": 3,
    "dit": null
@@ -100,7 +100,7 @@
   {
    "nom": "France Info/Retraite",
    "etat": 200,
-   "ms": 998,
+   "ms": 696,
    "vus": 4,
    "titres": 3,
    "dit": null
@@ -108,7 +108,7 @@
   {
    "nom": "Le Monde/Argent",
    "etat": 200,
-   "ms": 434,
+   "ms": 352,
    "vus": 3,
    "titres": 3,
    "dit": null
@@ -116,15 +116,15 @@
   {
    "nom": "Capital/Votre argent",
    "etat": 200,
-   "ms": 357,
-   "vus": 3,
+   "ms": 368,
+   "vus": 4,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://feed.prismamediadigital.com/v1/cap/rss?limit=20&categories=votre-argent"
   },
   {
    "nom": "MoneyVox",
    "etat": 200,
-   "ms": 191,
+   "ms": 167,
    "vus": 4,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://www.moneyvox.fr/actu/rss.php"
@@ -132,7 +132,7 @@
   {
    "nom": "France Info/Economie",
    "etat": 200,
-   "ms": 1145,
+   "ms": 448,
    "vus": 20,
    "titres": 2,
    "dit": null
@@ -140,9 +140,9 @@
   {
    "nom": "Le Monde/Economie",
    "etat": 200,
-   "ms": 358,
-   "vus": 20,
-   "titres": 2,
+   "ms": 350,
+   "vus": 15,
+   "titres": 3,
    "dit": null
   }
  ]
