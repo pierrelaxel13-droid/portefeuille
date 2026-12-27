@@ -1,6 +1,24 @@
 {
  "lignes": [
   {
+   "titre": "Vous voulez ouvrir un PEL ? Attendez le 1er janvier, le taux des nouveaux plans vient d'être relevé",
+   "lien": "https://www.capital.fr/votre-argent/vous-voulez-ouvrir-un-pel-attendez-le-1er-janvier-le-taux-des-nouveaux-plans-vient-d-etre-releve-1532913",
+   "source": "Capital",
+   "date": "2026-12-27T14:18:38.000Z"
+  },
+  {
+   "titre": "Livret A, LEP : vos intérêts de 2026 n'arriveront pas le même jour selon votre banque, les dates de versement",
+   "lien": "https://www.capital.fr/votre-argent/livret-a-lep-vos-interets-de-2026-n-arriveront-pas-le-meme-jour-selon-votre-banque-les-dates-de-versement-1532912",
+   "source": "Capital",
+   "date": "2026-12-27T13:18:42.000Z"
+  },
+  {
+   "titre": "Derrière la croissance de Korean Air, la puissance méconnue du transport aérien sud-coréen",
+   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/derriere-la-croissance-de-korean-air-la-puissance-meconnue-du-transport-aerien-sud-coreen_6825880_3234.html",
+   "source": "Le Monde",
+   "date": "2026-12-27T13:00:08.000Z"
+  },
+  {
    "titre": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne",
    "lien": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
    "source": "Le Monde",
@@ -31,22 +49,10 @@
    "date": "2026-12-27T08:00:59.000Z"
   },
   {
-   "titre": "Obligations : pourquoi les fonds datés sont le placement vedette de 2027. La chronique de Jean-Jacques Manceau",
-   "lien": "https://www.capital.fr/votre-argent/obligations-pourquoi-les-fonds-dates-sont-le-placement-vedette-de-2027-la-chronique-de-jean-jacques-manceau-1532708",
-   "source": "Capital",
-   "date": "2026-12-27T08:00:00.000Z"
-  },
-  {
    "titre": "Immobilier : Quel bilan pour l’année 2026 et quelles perspectives ?",
    "lien": "https://www.franceinfo.fr/replay-radio/info-immobilier/immobilier-quel-bilan-pour-l-annee-2026-et-quelles-perspectives_8340188.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
    "source": "France Info",
    "date": "2026-12-26T16:00:03.000Z"
-  },
-  {
-   "titre": "Acheter de l'or : lingots, Napoléon, frais et fiscalité à la revente",
-   "lien": "https://www.capital.fr/votre-argent/acheter-de-l-or-lingots-napoleon-frais-et-fiscalite-a-la-revente-1532876",
-   "source": "Capital",
-   "date": "2026-12-26T15:00:00.000Z"
   },
   {
    "titre": "ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses",
@@ -61,12 +67,6 @@
    "date": "2026-12-25T08:59:11.000Z"
   },
   {
-   "titre": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-25T07:00:04.000Z"
-  },
-  {
    "titre": "Quand le transporteur de lingots d’or censé livrer en main propre dépose le colis dans la boîte aux lettres",
    "lien": "https://www.lemonde.fr/argent/article/2026/12/24/quand-le-transporteur-de-lingots-d-or-cense-livrer-en-main-propre-depose-le-colis-dans-la-boite-aux-lettres_6825042_1657007.html",
    "source": "Le Monde",
@@ -79,12 +79,12 @@
   "Capital",
   "MoneyVox"
  ],
- "fait": "2026-12-27T13:00:23.509Z",
+ "fait": "2026-12-27T20:34:11.524Z",
  "flux": [
   {
    "nom": "France Info/Impots",
    "etat": 200,
-   "ms": 825,
+   "ms": 1004,
    "vus": 8,
    "titres": 3,
    "dit": null
@@ -92,7 +92,7 @@
   {
    "nom": "France Info/Immobilier",
    "etat": 200,
-   "ms": 807,
+   "ms": 688,
    "vus": 4,
    "titres": 3,
    "dit": null
@@ -100,7 +100,7 @@
   {
    "nom": "France Info/Retraite",
    "etat": 200,
-   "ms": 791,
+   "ms": 1064,
    "vus": 4,
    "titres": 3,
    "dit": null
@@ -108,7 +108,7 @@
   {
    "nom": "Le Monde/Argent",
    "etat": 200,
-   "ms": 340,
+   "ms": 376,
    "vus": 4,
    "titres": 3,
    "dit": null
@@ -116,7 +116,7 @@
   {
    "nom": "Capital/Votre argent",
    "etat": 200,
-   "ms": 411,
+   "ms": 830,
    "vus": 3,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://feed.prismamediadigital.com/v1/cap/rss?limit=20&categories=votre-argent"
@@ -124,7 +124,7 @@
   {
    "nom": "MoneyVox",
    "etat": 200,
-   "ms": 129,
+   "ms": 132,
    "vus": 3,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://www.moneyvox.fr/actu/rss.php"
@@ -132,7 +132,7 @@
   {
    "nom": "France Info/Economie",
    "etat": 200,
-   "ms": 433,
+   "ms": 616,
    "vus": 20,
    "titres": 2,
    "dit": null
@@ -140,8 +140,8 @@
   {
    "nom": "Le Monde/Economie",
    "etat": 200,
-   "ms": 315,
-   "vus": 17,
+   "ms": 442,
+   "vus": 11,
    "titres": 3,
    "dit": null
   }
