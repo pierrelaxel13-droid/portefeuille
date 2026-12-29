@@ -1,22 +1,52 @@
 {
  "lignes": [
   {
-   "titre": "Les Bourses mondiales prudentes après les frappes à Cuba",
-   "lien": "https://www.moneyvox.fr/bourse/actualites/111907/les-bourses-mondiales-prudentes-apres-les-frappes-a-cuba",
-   "source": "MoneyVox",
-   "date": "2026-12-28T13:33:42.000Z"
+   "titre": "« Apple représente aux yeux des marchés la valeur refuge à l’ère de l’IA, qui charrie autant de promesses que d’inquiétudes »",
+   "lien": "https://www.lemonde.fr/idees/article/2026/12/29/apple-represente-aux-yeux-des-marches-la-valeur-refuge-a-l-ere-de-l-ia-qui-charrie-autant-de-promesses-que-d-inquietudes_6826258_3232.html",
+   "source": "Le Monde",
+   "date": "2026-12-29T14:00:07.000Z"
   },
   {
-   "titre": "Frais bancaires professionnels : des libellés communs dès le 1er janvier 2027",
-   "lien": "https://www.moneyvox.fr/tarif-bancaire/actualites/111901/frais-bancaires-professionnels-des-libelles-communs-des-le-1er-janvier-2027",
+   "titre": "Les marchés boursiers mondiaux au ralenti, entre Cuba et puces électroniques",
+   "lien": "https://www.moneyvox.fr/bourse/actualites/111918/les-marches-boursiers-mondiaux-au-ralenti-entre-cuba-et-puces-electroniques",
    "source": "MoneyVox",
-   "date": "2026-12-28T11:41:17.000Z"
+   "date": "2026-12-29T13:42:44.000Z"
   },
   {
-   "titre": "Bourse de Paris : le CAC 40 attentiste après les frappes à Cuba",
-   "lien": "https://www.moneyvox.fr/bourse/actualites/111902/bourse-de-paris-le-cac-40-attentiste-apres-les-frappes-a-cuba",
+   "titre": "Bourse de Paris : le CAC 40 en prudente hausse",
+   "lien": "https://www.moneyvox.fr/bourse/actualites/111916/bourse-de-paris-le-cac-40-en-prudente-hausse",
    "source": "MoneyVox",
-   "date": "2026-12-28T11:17:01.000Z"
+   "date": "2026-12-29T09:29:07.000Z"
+  },
+  {
+   "titre": "Surendettement : les démarches auprès de la Banque de France vont être simplifiées",
+   "lien": "https://www.moneyvox.fr/credit/actualites/111915/surendettement-les-demarches-aupres-de-la-banque-de-france-vont-etre-simplifiees",
+   "source": "MoneyVox",
+   "date": "2026-12-29T09:05:33.000Z"
+  },
+  {
+   "titre": "Avec l'adoption du budget, 173 000 étudiants vont devoir choisir entre les aides au logement ou un avantage fiscal pour leurs parents à la rentrée 2027",
+   "lien": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "France Info",
+   "date": "2026-12-29T05:15:50.000Z"
+  },
+  {
+   "titre": "ETF : comment investir sans frais de courtage",
+   "lien": "https://www.lemonde.fr/argent/article/2026/12/29/etf-comment-investir-sans-frais-de-courtage_6826191_1657007.html",
+   "source": "Le Monde",
+   "date": "2026-12-29T05:00:11.000Z"
+  },
+  {
+   "titre": "Logement social : le gouvernement allège les sanctions contre les communes hors des quotas",
+   "lien": "https://www.franceinfo.fr/economie/pouvoir-achat/logement/logement-social-le-gouvernement-allege-les-sanctions-contre-les-communes-hors-des-quotas_8347628.html#xtor=RSS-3-%5Beconomie%5D",
+   "source": "France Info",
+   "date": "2026-12-28T22:39:02.000Z"
+  },
+  {
+   "titre": "Bitcoin : faut-il vendre, garder ou racheter après 60% de chute ?",
+   "lien": "https://www.capital.fr/votre-argent/bitcoin-faut-il-vendre-garder-ou-racheter-apres-60-de-chute-1532849",
+   "source": "Capital",
+   "date": "2026-12-28T17:00:00.000Z"
   },
   {
    "titre": "Une cellule de régularisation ouverte sur le site des impôts dès le 1er janvier pour les repentis fiscaux",
@@ -41,36 +71,6 @@
    "lien": "https://www.capital.fr/votre-argent/banque-ou-courtier-en-ligne-lequel-choisir-pour-investir-en-bourse-1532828",
    "source": "Capital",
    "date": "2026-12-28T05:45:00.000Z"
-  },
-  {
-   "titre": "Frais bancaires à l’étranger : les banques de réseau affûtent leurs offres",
-   "lien": "https://www.lemonde.fr/argent/article/2026/12/28/frais-bancaires-a-l-etranger-les-banques-de-reseau-affutent-leurs-offres_6826027_1657007.html",
-   "source": "Le Monde",
-   "date": "2026-12-28T05:00:16.000Z"
-  },
-  {
-   "titre": "Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens",
-   "lien": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html",
-   "source": "Le Monde",
-   "date": "2026-12-28T04:00:03.000Z"
-  },
-  {
-   "titre": "Vous voulez ouvrir un PEL ? Attendez le 1er janvier, le taux des nouveaux plans vient d'être relevé",
-   "lien": "https://www.capital.fr/votre-argent/vous-voulez-ouvrir-un-pel-attendez-le-1er-janvier-le-taux-des-nouveaux-plans-vient-d-etre-releve-1532913",
-   "source": "Capital",
-   "date": "2026-12-27T14:18:38.000Z"
-  },
-  {
-   "titre": "Plan d’épargne-retraite : les parents d’un enfant handicapé vont être autorisés à débloquer leur épargne",
-   "lien": "https://www.lemonde.fr/economie/article/2026/12/27/plan-d-epargne-retraite-les-parents-d-un-enfant-handicape-vont-etre-autorises-a-debloquer-leur-epargne_6825867_3234.html",
-   "source": "Le Monde",
-   "date": "2026-12-27T10:42:57.000Z"
-  },
-  {
-   "titre": "Immobilier : Quel bilan pour l’année 2026 et quelles perspectives ?",
-   "lien": "https://www.franceinfo.fr/replay-radio/info-immobilier/immobilier-quel-bilan-pour-l-annee-2026-et-quelles-perspectives_8340188.html#xtor=RSS-3-%5Beconomie%2Fimmobilier%5D",
-   "source": "France Info",
-   "date": "2026-12-26T16:00:03.000Z"
   }
  ],
  "sources": [
@@ -79,12 +79,12 @@
   "Capital",
   "MoneyVox"
  ],
- "fait": "2026-12-28T16:20:24.214Z",
+ "fait": "2026-12-29T14:53:53.247Z",
  "flux": [
   {
    "nom": "France Info/Impots",
    "etat": 200,
-   "ms": 1105,
+   "ms": 1470,
    "vus": 3,
    "titres": 3,
    "dit": null
@@ -92,7 +92,7 @@
   {
    "nom": "France Info/Immobilier",
    "etat": 200,
-   "ms": 957,
+   "ms": 456,
    "vus": 4,
    "titres": 3,
    "dit": null
@@ -100,7 +100,7 @@
   {
    "nom": "France Info/Retraite",
    "etat": 200,
-   "ms": 1208,
+   "ms": 1170,
    "vus": 4,
    "titres": 3,
    "dit": null
@@ -108,7 +108,7 @@
   {
    "nom": "Le Monde/Argent",
    "etat": 200,
-   "ms": 425,
+   "ms": 376,
    "vus": 3,
    "titres": 3,
    "dit": null
@@ -116,7 +116,7 @@
   {
    "nom": "Capital/Votre argent",
    "etat": 200,
-   "ms": 922,
+   "ms": 355,
    "vus": 3,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://feed.prismamediadigital.com/v1/cap/rss?limit=20&categories=votre-argent"
@@ -125,23 +125,23 @@
    "nom": "MoneyVox",
    "etat": 200,
    "ms": 121,
-   "vus": 7,
+   "vus": 5,
    "titres": 3,
    "dit": "page web ; flux annonce suivi vers https://www.moneyvox.fr/actu/rss.php"
   },
   {
    "nom": "France Info/Economie",
    "etat": 200,
-   "ms": 661,
+   "ms": 526,
    "vus": 19,
-   "titres": 3,
+   "titres": 2,
    "dit": null
   },
   {
    "nom": "Le Monde/Economie",
    "etat": 200,
-   "ms": 431,
-   "vus": 13,
+   "ms": 375,
+   "vus": 20,
    "titres": 3,
    "dit": null
   }
